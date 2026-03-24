@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Heguru India</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #FF6B00;
+            --secondary: #1a1a1a;
+            --text: #333333;
+            --light-bg: #f8fafc;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--light-bg);
+            color: var(--text);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .error-container {
+            text-align: center;
+            max-width: 600px;
+            padding: 2rem;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .illustration {
+            width: 100%;
+            max-width: 450px;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        /* SVG styling to mimic the screenshot's vibe */
+        .svg-404 {
+            width: 100%;
+            height: auto;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            color: var(--secondary);
+            font-weight: 700;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 2.5rem;
+        }
+
+        .btn-home {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 107, 0, 0.2);
+        }
+
+        .btn-home:hover {
+            background: #cc5500;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 0, 0.3);
+        }
+
+        .logo-small {
+            height: 60px;
+            margin-bottom: 2rem;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+        }
+    .logo-medium {
+}
+    .logo-big {
+}
+    </style>
+</head>
+
+<body>
+    <div class="error-container">
+        <!-- Minimalist Logo -->
+        <a href="index.html"><img src="images/heguru logo-01-01.svg" alt="Heguru India" width="101" height="100" class="logo-medium"></a>
+
+        <!-- Illustration -->
+        <div class="illustration">
+            <svg class="svg-404" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Background Grid/Lines -->
+                <line x1="50" y1="150" x2="450" y2="150" stroke="#e2e8f0" stroke-width="1" />
+                <line x1="250" y1="50" x2="250" y2="250" stroke="#e2e8f0" stroke-width="1" />
+
+                <!-- 404 Text -->
+                <text x="50%" y="45%" text-anchor="middle" font-family="Outfit" font-size="120" font-weight="900"
+                    fill="none" stroke="#cbd5e1" stroke-width="2" opacity="0.3">404</text>
+
+                <!-- Skateboard Style person (simplified abstraction) -->
+                <g transform="translate(180, 100)">
+                    <!-- Skateboard -->
+                    <rect x="20" y="110" width="100" height="8" rx="4" fill="#1e293b" />
+                    <circle cx="40" cy="122" r="6" fill="#1e293b" />
+                    <circle cx="100" cy="122" r="6" fill="#1e293b" />
+                    <!-- Skater logic (abstract) -->
+                    <circle cx="70" cy="30" r="15" fill="#f1f5f9" stroke="#1e293b" stroke-width="3" />
+                    <path d="M70,45 L70,85 L40,110 M70,85 L100,110" stroke="#1e293b" stroke-width="6"
+                        stroke-linecap="round" fill="none" />
+                    <path d="M70,55 L40,75 L100,75" stroke="#1e293b" stroke-width="6" stroke-linecap="round"
+                        fill="none" />
+                </g>
+
+                <!-- Abstract curves from screenshot -->
+                <path d="M150,180 Q250,250 350,180" stroke="#FF6B00" stroke-width="12" fill="none"
+                    stroke-linecap="round" opacity="0.4" />
+            </svg>
+        </div>
+
+        <h1>This Page Does Not Exist</h1>
+        <p>Sorry, the page you are looking for could not be found. It's just an accident that was not intentional.</p>
+
+        <a href="index.html" class="btn-home"><i class="fas fa-home"></i> Go Back Home</a>
+    </div>
+</body>
+
+</html>

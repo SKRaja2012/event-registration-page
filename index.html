@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKR</title>
+    <meta name="description"
+        content="Unlock potential with SKR's specialized programs. Workshops for personal and professional growth.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=1.2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text">SKR</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-tag">Right Brain Education</span>
+                <h1>Every Child Is a <span class="highlight">Genius</span></h1>
+                <p class="hero-subtext">The right brain develops first. When nurtured early, children show stronger
+                    memory, focus, and confidence — naturally.</p>
+                <p class="hero-support">As a parent, taking the right step early can make all the difference.</p>
+                <div class="hero-actions">
+                    <a href="#offerings" class="btn btn-primary">View Programs <i class="fas fa-arrow-down"></i></a>
+                    <div class="trust-badges">
+                        <span><i class="fas fa-check-circle"></i> International Standard</span>
+                        <span><i class="fas fa-check-circle"></i> Certified Experts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right-Side Contact/Enquiry Form -->
+            <div class="hero-form-wrapper">
+                <div class="glass-form">
+                    <h3>Quick Enquiry</h3>
+                    <p>Have questions? expert will call you.</p>
+                    <form id="heroEnquiryForm">
+                        <div class="form-group">
+                            <input type="text" name="parent_name" placeholder="Parent Name *" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="mobile" id="heroMobileInput" placeholder="Mobile Number *" required
+                                pattern="[0-9]{10}" maxlength="10">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email Address *" required>
+                        </div>
+
+                        <div class="form-group">
+                            <select name="state" required>
+                                <option value="" disabled selected>Select State *</option>
+                                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                                <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                                <option value="Assam">Assam</option>
+                                <option value="Bihar">Bihar</option>
+                                <option value="Chhattisgarh">Chhattisgarh</option>
+                                <option value="Goa">Goa</option>
+                                <option value="Gujarat">Gujarat</option>
+                                <option value="Haryana">Haryana</option>
+                                <option value="Himachal Pradesh">Himachal Pradesh</option>
+                                <option value="Jharkhand">Jharkhand</option>
+                                <option value="Karnataka">Karnataka</option>
+                                <option value="Kerala">Kerala</option>
+                                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                                <option value="Maharashtra">Maharashtra</option>
+                                <option value="Manipur">Manipur</option>
+                                <option value="Meghalaya">Meghalaya</option>
+                                <option value="Mizoram">Mizoram</option>
+                                <option value="Nagaland">Nagaland</option>
+                                <option value="Odisha">Odisha</option>
+                                <option value="Punjab">Punjab</option>
+                                <option value="Rajasthan">Rajasthan</option>
+                                <option value="Sikkim">Sikkim</option>
+                                <option value="Tamil Nadu">Tamil Nadu</option>
+                                <option value="Telangana">Telangana</option>
+                                <option value="Tripura">Tripura</option>
+                                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                                <option value="Uttarakhand">Uttarakhand</option>
+                                <option value="West Bengal">West Bengal</option>
+                                <option value="Andaman and Nicobar Islands">Andaman and Nicobar Islands</option>
+                                <option value="Chandigarh">Chandigarh</option>
+                                <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra and Nagar Haveli and
+                                    Daman and Diu</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Jammu and Kashmir">Jammu and Kashmir</option>
+                                <option value="Ladakh">Ladakh</option>
+                                <option value="Lakshadweep">Lakshadweep</option>
+                                <option value="Puducherry">Puducherry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="city" placeholder="Enter Your City *" required>
+                        </div>
+                        <div class="form-group">
+                            <select name="child_age" required>
+                                <option value="" disabled selected>Select Child's Age *</option>
+                                <option value="0-3">0-3 Years</option>
+                                <option value="4-6">4-6 Years</option>
+                                <option value="7-10">7-10 Years</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <select id="heroProgramSelect" name="program" required>
+                                <option value="" disabled selected>Select Program *</option>
+                                <option value="BMIT">BMIT Assessment</option>
+                                <option value="Parenting Online">Right Brain Parenting (Online)</option>
+                                <option value="Parenting Matching">2-Day Parenting Workshop</option>
+                                <option value="Book">Right Brain Parenting Book</option>
+                                <option value="Memory">Memory Tricks Workshop</option>
+                                <option value="Quantum">Quantum School Workshop</option>
+                                <option value="Teachers">Q-Power Teacher Workshop</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-secondary btn-block">Request Callback</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </header>
+
+    <!-- Offerings Section -->
+    <section id="offerings" class="offerings-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Programs</h2>
+                <p>Select a program to view details and register</p>
+            </div>
+
+            <div class="category-nav">
+                <div class="pill-group">
+                    <button class="nav-pill active" data-filter="all">All Programs</button>
+                    <button class="nav-pill" data-filter="parenting">Parenting</button>
+                    <button class="nav-pill" data-filter="children">For Children</button>
+                    <button class="nav-pill" data-filter="educators">For Educators</button>
+                </div>
+                <div class="quick-filter-wrapper">
+                    <select id="quickProgramFilter" class="quick-filter-select">
+                        <option value="all">Quick Select Program</option>
+                        <option value="BMIT Assessment">BMIT Assessment</option>
+                        <option value="Right Brain Parenting (Online)">Parenting Online</option>
+                        <option value="2-Day Parenting Workshop">2-Day Workshop</option>
+                        <option value="Right Brain Book">Parenting Book</option>
+                        <option value="Memory Tricks Workshop">Memory Tricks</option>
+                        <option value="Quantum School Workshop">Quantum School</option>
+                        <option value="Q-Power Teacher Workshop">Teacher Workshop</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="programs-grid">
+
+                <!-- Offering 1 (BMIT) -->
+                <div class="program-card" data-category="parenting" data-program-name="BMIT Assessment">
+                    <div class="card-tag">Assessment</div>
+                    <div class="card-title">
+                        <h3><i class="fas fa-brain"></i> BMIT – Brain Mapping Intelligence Test</h3>
+                        <span class="price-pill">₹299</span>
+                    </div>
+                    <div class="card-meta">
+                        <span><i class="far fa-clock"></i> Individual</span>
+                        <span><i class="fas fa-child"></i> 0–10 yrs</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-brain"></i> Understand learning style</li>
+                        <li><i class="fas fa-lightbulb"></i> Memory & processing insights</li>
+                        <li><i class="fas fa-user-md"></i> Expert-led analysis</li>
+                    </ul>
+                    <button class="btn btn-primary register-btn" data-program="BMIT Assessment" data-fee="299">Register
+                        Now</button>
+                </div>
+
+                <!-- Offering 2 -->
+                <div class="program-card" data-category="parenting" data-program-name="Right Brain Parenting (Online)">
+                    <div class="card-tag">Online Workshop</div>
+                    <div class="card-title">
+                        <h3><i class="fas fa-laptop-house"></i> Right Brain Parenting – Online</h3>
+                        <span class="price-pill">₹1,999</span>
+                    </div>
+                    <div class="card-meta">
+                        <span><i class="far fa-clock"></i> 4 Hours</span>
+                        <span><i class="fas fa-video"></i> Online</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-globe"></i> Early years development</li>
+                        <li><i class="fas fa-home"></i> At-home strategies</li>
+                        <li><i class="fas fa-users"></i> Interactive session</li>
+                    </ul>
+                    <button class="btn btn-primary register-btn" data-program="Right Brain Parenting (Online)"
+                        data-fee="1999">Register & Pay</button>
+                </div>
+
+                <!-- Offering 3 -->
+                <div class="program-card" data-category="parenting" data-program-name="2-Day Parenting Workshop">
+                    <div class="card-tag">In-Person</div>
+                    <div class="card-title">
+                        <h3><i class="fas fa-calendar-alt"></i> 2-Day Right Brain Parenting</h3>
+                        <span class="price-pill">₹9,999</span>
+                    </div>
+                    <div class="card-meta">
+                        <span><i class="far fa-clock"></i> 2 Full Days</span>
+                        <span><i class="fas fa-map-marker-alt"></i> In-Centre</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-graduation-cap"></i> Deep dive training</li>
+                        <li><i class="fas fa-hands-helping"></i> Hands-on guidance</li>
+                        <li><i class="fas fa-clipboard-list"></i> Habits & clarity</li>
+                    </ul>
+                    <button class="btn btn-primary register-btn" data-program="2-Day Parenting Workshop"
+                        data-fee="9999">Secure Spot</button>
+                </div>
+
+                <!-- Offering 4 -->
+                <div class="program-card" data-category="parenting" data-program-name="Right Brain Book">
+                    <div class="card-tag">Resource</div>
+                    <div class="card-title">
+                        <h3><i class="fas fa-book-open"></i> Right Brain Parenting Book</h3>
+                        <span class="price-pill">₹499</span>
+                    </div>
+                    <div class="card-meta">
+                        <span><i class="fas fa-truck"></i> Home Delivery</span>
+                        <span><i class="fas fa-book-open"></i> Pocket Guide</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-book-open"></i> Brain development basics</li>
+                        <li><i class="fas fa-star"></i> Stimulation techniques</li>
+                        <li><i class="fas fa-calendar-day"></i> Simple daily habits</li>
+                    </ul>
+                    <button class="btn btn-primary register-btn" data-program="Right Brain Book" data-fee="499"
+                        data-require-address="true">Buy Now</button>
+                </div>
+
+                <!-- Offering 5 -->
+                <div class="program-card" data-category="children" data-program-name="Memory Tricks Workshop">
+                    <div class="card-tag">Ages 6-10</div>
+                    <div class="card-title">
+                        <h3><i class="fas fa-magic"></i> 1-Hour Memory Tricks Workshop</h3>
+                        <span class="price-pill">₹499</span>
+                    </div>
+                    <div class="card-meta">
+                        <span><i class="far fa-clock"></i> 1 Hour</span>
+                        <span><i class="fas fa-magic"></i> In-Centre</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-magic"></i> Fun memory tricks</li>
+                        <li><i class="fas fa-ear-listen"></i> Concentration boosts</li>
+                        <li><i class="fas fa-laugh"></i> Engaging format</li>
+                    </ul>
+                    <button class="btn btn-primary register-btn" data-program="Memory Tricks Workshop"
+                        data-fee="499">Register Child</button>
+                </div>
+
+                <!-- Offering 6 -->
+                <div class="program-card" data-category="children" data-program-name="Quantum School Workshop">
+                    <div class="card-tag">Ages 6+</div>
+                    <div class="card-title">
+                        <h3><i class="fas fa-atom"></i> Quantum School Workshop</h3>
+                        <span class="price-pill">₹2,999</span>
+                    </div>
+                    <div class="card-meta">
+                        <span><i class="far fa-clock"></i> 2 Days</span>
+                        <span><i class="fas fa-om"></i> Advanced</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-eye"></i> Intuition learning</li>
+                        <li><i class="fas fa-om"></i> Guided meditation</li>
+                        <li><i class="fas fa-shield-alt"></i> Confidence building</li>
+                    </ul>
+                    <button class="btn btn-primary register-btn" data-program="Quantum School Workshop"
+                        data-fee="2999">Enquire Now</button>
+                </div>
+
+                <!-- Offering 7 (Teachers) -->
+                <div class="program-card" data-category="educators" data-program-name="Q-Power Teacher Workshop">
+                    <div class="card-tag">Professional</div>
+                    <div class="card-title">
+                        <h3><i class="fas fa-chalkboard-teacher"></i> Q-Power Teaching Techniques</h3>
+                        <span class="price-pill">₹4,999</span>
+                    </div>
+                    <div class="card-meta">
+                        <span><i class="far fa-clock"></i> 4 Days</span>
+                        <span><i class="fas fa-chalkboard-teacher"></i> Hybrid</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-tools"></i> Teaching toolkits</li>
+                        <li><i class="fas fa-sync"></i> Follow-up audits</li>
+                        <li><i class="fas fa-hand-holding-heart"></i> Digital support</li>
+                    </ul>
+                    <button class="btn btn-primary register-btn" data-program="Q-Power Teacher Workshop"
+                        data-fee="4999">Join Batch</button>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-tag-wrapper text-center">
+                <center><span class="section-pill">Testimonials</span></center>
+            </div>
+            <div class="section-header text-center">
+                <h2>Hear <span class="highlight-underline">What They</span> Are Saying</h2>
+                <p class="section-subtext">We value the voices of our community. Discover how our programs have made a
+                    lasting impact through these heartfelt stories.</p>
+            </div>
+
+            <div class="testimonials-container">
+                <div class="testimonials-track">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p class="testimonial-text">Joining this program has been a turning point in my child’s
+                                early development. Before coming here, I had no idea that children as young as 2.5 years
+                                could grasp and respond to so much. After starting, I’ve seen a noticeable increase in
+                                her grasping power and memory.</p>
+                            <h4 class="testimonial-author">ELAKIYA</h4>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p class="testimonial-text">This has truly been a blessing for our family. Before joining,
+                                my son's patience level was almost zero. But after attending sessions, I’ve noticed a
+                                remarkable change. He is calmer, more focused, and able to engage for longer periods.
+                            </p>
+                            <h4 class="testimonial-author">RASHIGA</h4>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p class="testimonial-text">Ever since my daughter started attending the classes, I’ve seen
+                                such a beautiful transformation in her. The moment she steps into class, her face lights
+                                up with the biggest grin! She absolutely loves being there and looks forward to all the
+                                fun and engaging activities.</p>
+                            <h4 class="testimonial-author">SRINITHI</h4>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="pagination-dots text-center" id="testimonialDots">
+                <!-- Dots generated via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Modal -->
+    <div id="registrationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header text-center">
+                <h2>Complete Registration</h2>
+                <div id="selectedProgramSummary" class="summary-box"
+                    style="margin-top: 10px; padding: 10px; background: #fff5eb; border-radius: 8px;">
+                    <h3 id="modalProgramName" style="font-size: 1.1rem; margin:0;">Program Name</h3>
+                    <p class="fee" style="margin:0; color: #FF6B00; font-weight: bold;"> <span
+                            id="modalProgramFee"></span></p>
+                </div>
+            </div>
+            <form id="mainRegistrationForm" class="modal-form">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Child Name *</label>
+                        <input type="text" name="student_name" placeholder="Child's Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Child DOB *</label>
+                        <input type="date" name="dob" id="dobInput" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Parent Name *</label>
+                        <input type="text" name="parent_name" placeholder="Parent's Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-phone"></i> Mobile Number *</label>
+                        <div class="input-container">
+                            <input type="tel" name="mobile" id="mobileInput" placeholder="10-digit mobile number"
+                                required pattern="[0-9]{10}" maxlength="10">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email ID (Optional)</label>
+                        <input type="email" name="email" placeholder="example@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Select State *</label>
+                        <select name="state" required>
+                            <option value="" disabled selected>Select State</option>
+                            <option value="Andhra Pradesh">Andhra Pradesh</option>
+                            <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                            <option value="Assam">Assam</option>
+                            <option value="Bihar">Bihar</option>
+                            <option value="Chhattisgarh">Chhattisgarh</option>
+                            <option value="Goa">Goa</option>
+                            <option value="Gujarat">Gujarat</option>
+                            <option value="Haryana">Haryana</option>
+                            <option value="Himachal Pradesh">Himachal Pradesh</option>
+                            <option value="Jharkhand">Jharkhand</option>
+                            <option value="Karnataka">Karnataka</option>
+                            <option value="Kerala">Kerala</option>
+                            <option value="Madhya Pradesh">Madhya Pradesh</option>
+                            <option value="Maharashtra">Maharashtra</option>
+                            <option value="Manipur">Manipur</option>
+                            <option value="Meghalaya">Meghalaya</option>
+                            <option value="Mizoram">Mizoram</option>
+                            <option value="Nagaland">Nagaland</option>
+                            <option value="Odisha">Odisha</option>
+                            <option value="Punjab">Punjab</option>
+                            <option value="Rajasthan">Rajasthan</option>
+                            <option value="Sikkim">Sikkim</option>
+                            <option value="Tamil Nadu">Tamil Nadu</option>
+                            <option value="Telangana">Telangana</option>
+                            <option value="Tripura">Tripura</option>
+                            <option value="Uttar Pradesh">Uttar Pradesh</option>
+                            <option value="Uttarakhand">Uttarakhand</option>
+                            <option value="West Bengal">West Bengal</option>
+                            <option value="Andaman and Nicobar Islands">Andaman and Nicobar Islands</option>
+                            <option value="Chandigarh">Chandigarh</option>
+                            <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra and Nagar Haveli and Daman
+                                and Diu</option>
+                            <option value="Delhi">Delhi</option>
+                            <option value="Jammu and Kashmir">Jammu and Kashmir</option>
+                            <option value="Ladakh">Ladakh</option>
+                            <option value="Lakshadweep">Lakshadweep</option>
+                            <option value="Puducherry">Puducherry</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>City *</label>
+                        <input type="text" name="city" placeholder="Your City" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Select Workshop *</label>
+                        <select id="programSelect" name="program" required>
+                            <option value="" disabled selected>Select an Offering</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Address -->
+                <div class="form-group" id="addressField" style="display: none;">
+                    <label>Address *</label>
+                    <textarea name="address" id="addressTextarea" rows="2" placeholder="Full address"></textarea>
+                </div>
+
+                <!-- Fee Display & Coupon -->
+                <div class="fee-section-wrapper"
+                    style="background: #f9fafb; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                    <div class="coupon-row">
+                        <input type="text" id="couponInput" placeholder="COUPON CODE">
+                        <button type="button" id="applyCouponBtn" class="btn-text">Apply</button>
+                    </div>
+
+                    <small id="couponMessage" style="display: block; margin-bottom: 5px; font-weight: 500;"></small>
+
+                    <div class="fee-display"
+                        style="display: flex; justify-content: space-between; align-items: center; background: none; padding: 0; margin: 0; border: none;">
+                        <span>Total Fee:</span>
+                        <div class="price-box" style="text-align: right;">
+                            <span id="originalFee"
+                                style="text-decoration: line-through; color: #999; font-size: 0.9em; display: none;">₹0</span>
+                            <strong id="displayFee" style="color: #FF6B00; font-size: 1.4rem;">₹0</strong>
+                        </div>
+                        <input type="hidden" name="fee" id="feeInput">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block btn-lg" id="finalSubmitBtn">Pay Now &
+                    Register</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal (Hidden initially) -->
+    <div id="confirmationModal" class="modal">
+        <div class="modal-content text-center">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h2>Registration Successful!</h2>
+            <p id="confirmationMessage">Thank you for registering. Details will be sent to your number shortly.</p>
+            <div class="next-steps left-align">
+                <h4>What happens next?</h4>
+                <ul id="nextStepsList">
+                    <!-- Populated via JS -->
+                </ul>
+            </div>
+            <button id="closeConfirmationBtn" class="btn btn-secondary">Close</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 SKR. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Quick Enquiry Success Modal -->
+    <div id="enquirySuccessModal" class="modal">
+        <div class="modal-content text-center" style="max-width: 400px; padding: 3rem;">
+            <span class="close-modal" id="closeEnquiryModal">&times;</span>
+            <div class="success-animation">
+                <i class="fas fa-check-circle"
+                    style="font-size: 5rem; color: #22c55e; margin-bottom: 1.5rem; animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);"></i>
+            </div>
+            <h2 style="color: #333; margin-bottom: 1rem;">Thank You!</h2>
+            <p style="color: #666; font-size: 1.1rem; line-height: 1.6;">Your enquiry has been submitted
+                successfully.<br>Our team will contact you shortly.</p>
+            <button class="btn btn-primary" style="margin-top: 2rem;"
+                onclick="document.getElementById('enquirySuccessModal').classList.remove('show')">Close</button>
+        </div>
+    </div>
+
+    <script src="js/main.js?v=1.3"></script>
+</body>
+
+</html>
